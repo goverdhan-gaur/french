@@ -1,0 +1,56 @@
+{
+  "id": "a1-u1-l1",
+  "slug": "greetings",
+  "level": "A1",
+  "unitId": "a1-unit1",
+  "unitNumber": 1,
+  "lessonNumber": 1,
+  "title": "Greetings",
+  "titleFrench": "Les salutations",
+  "description": "Learn to say hello and goodbye in French.",
+  "objectives": [
+    "Say hello at different times of day",
+    "Say goodbye in various ways",
+    "Understand when to use formal vs informal"
+  ],
+  "estimatedMinutes": 10,
+  "xpReward": 20,
+  "vocabularyIds": [
+    "bonjour",
+    "salut",
+    "bonsoir",
+    "au-revoir",
+    "a-bientot",
+    "bonne-nuit"
+  ],
+  "grammarTopicId": null,
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "word_introduction",
+      "instruction": "Learn this word",
+      "points": 2,
+      "vocabularyId": "bonjour"
+    },
+    {
+      "id": "ex2",
+      "type": "multiple_choice_fr_en",
+      "instruction": "What does this mean?",
+      "points": 3,
+      "prompt": "Bonjour",
+      "audioUrl": "/audio/vocabulary/bonjour.mp3",
+      "options": [
+        { "id": "a", "text": "Hello / Good day" },
+        { "id": "b", "text": "Goodbye" },
+        { "id": "c", "text": "Good night" },
+        { "id": "d", "text": "See you soon" }
+      ],
+      "correctOptionId": "a"
+    }
+  ],
+  "prerequisiteLessons": [],
+  "culturalNote": {
+    "title": "Formal vs Informal",
+    "content": "In French, 'Bonjour' is the standard greeting for any time of day and is appropriate in both formal and informal situations. 'Salut' is more casual, like 'Hi' in English, and should only be used with friends, family, or people your own age. After about 6 PM, you can switch to 'Bonsoir' (Good evening)."
+  }
+}
